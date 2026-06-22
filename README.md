@@ -27,7 +27,7 @@ This repository documents my journey of learning C++ programming fundamentals th
 
 ---
 
-## 🛠 Language
+## Language
 
 - C++
 
